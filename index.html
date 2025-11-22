@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página de login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="form-container">
+        <p class="title">Login</p>
+        <form class="form">
+            <div class="input-group">
+                <label for="username">E-mail</label>
+                <input type="text" name="username" id="username" placeholder="">
+            </div>
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" name="password" id="password" placeholder="">
+                <div class="forgot">
+                    <a href="./recuperar_senha.html">Esqueci minha senha</a>
+                </div>
+            </div>
+            <button onclick="botaoentrar"class="sign">Entrar</button>
+        </form>
+        <div class="social-message">
+            <div class="line"></div>
+            <p class="message">Faça login com suas contas</p>
+            <div class="line"></div>
+        </div>
+        <div class="social-icons">
+            <a href="https://www.google.com/" target="_blank" aria-label="Acessar com o Google" class="icone">
+                <img src="./midia/google-circle.png" alt="Google icone" class="social-img"> </a>
+            <a href="https://github.com/" target="_blank" aria-label="Acessar com o Github" class="icone">
+                <img src="./midia/github.png" alt="Github icone" class="social-img"></a>
+            <a href="https://www.linkedin.com/home?originalSubdomain=br" target="_blank" aria-label="Acessar com o linkedin" class="icone">
+                <img src="./midia/linkedin.png" alt="Linkedin icone" class="social-img">
+            </a>
+        </div>
+        <p class="signup"> Não tem uma conta?
+            <a href="/criarconta.html"rel="noopener noreferrer" href="#" class="">Criar conta</a>
+        </p>
+    </div>
+    <div id="custom-alert" class="custom-alert" role="alert" aria-live="assertive" aria-atomic="true" hidden></div>
+</body>
+<script src="/script.js"></script>
+
+</html>
